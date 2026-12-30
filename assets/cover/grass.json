@@ -1,0 +1,47 @@
+{
+ "blades": 64,
+ "rows": 6,
+ "tufts": 64,
+ "classes": {
+  "fine": {
+   "first": 0,
+   "count": 14,
+   "height": 0.085
+  },
+  "broad": {
+   "first": 14,
+   "count": 7,
+   "height": 0.133
+  },
+  "rust": {
+   "first": 21,
+   "count": 7,
+   "height": 0.135
+  },
+  "meadow": {
+   "first": 28,
+   "count": 9,
+   "height": 0.171
+  },
+  "lawn": {
+   "first": 37,
+   "count": 7,
+   "height": 0.044
+  },
+  "culm": {
+   "first": 44,
+   "count": 8,
+   "height": 0.413
+  },
+  "thatch": {
+   "first": 52,
+   "count": 6,
+   "height": 0.03
+  },
+  "sedge": {
+   "first": 58,
+   "count": 6,
+   "height": 0.14
+  }
+ }
+}

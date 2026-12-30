@@ -1,0 +1,176 @@
+{
+ "frame": {
+  "x0": -2560,
+  "z0": -3072,
+  "x1": 2560,
+  "z1": 3072,
+  "note": "u = (x - x0) / (x1 - x0), v = (z - z0) / (z1 - z0), first row north; colour is sRGB; alpha 0 = nothing to say here, show the ground"
+ },
+ "map": {
+  "title": "Swiss national map 1:10,000",
+  "source": "swisstopo, Landeskarte 1:10 000 (ch.swisstopo.landeskarte-farbe-10), WMS, December 2026",
+  "note": "The national border is part of the map",
+  "legend": []
+ },
+ "geology": {
+  "title": "Geology",
+  "source": "swisstopo GeoCover V3, sheets 1294 Grono and 1274 Mesocco (geology.gpkg, November 2026 edition)",
+  "note": "English names shortened from the Italian and German map text; colours chosen for this model",
+  "legend": [
+   {
+    "group": "Bedrock",
+    "color": "#e59a8c",
+    "name": "Migmatite and granite gneiss (Bodengo-Gruf unit): rock that began to melt",
+    "km2": 6.8
+   },
+   {
+    "group": "Bedrock",
+    "color": "#c9a27c",
+    "name": "Mica schist and gneiss from old sediments (Bodengo-Gruf unit)",
+    "km2": 1.09
+   },
+   {
+    "group": "Bedrock",
+    "color": "#f0bfa6",
+    "name": "Granite gneiss, the \"basal gneiss\" of the Adula nappe (Argio unit)",
+    "km2": 8.06
+   },
+   {
+    "group": "Bedrock",
+    "color": "#e3ab6e",
+    "name": "Granite gneiss and banded gneiss (Groven unit)",
+    "km2": 7.28
+   },
+   {
+    "group": "Bedrock",
+    "color": "#d8c06f",
+    "name": "Granite gneiss and banded gneiss (Gana-Palingera unit)",
+    "km2": 0.89
+   },
+   {
+    "group": "Bedrock",
+    "color": "#8fae6d",
+    "name": "Mixed gneiss with lenses of eclogite, amphibolite and marble (Soazza unit)",
+    "km2": 1.6
+   },
+   {
+    "group": "Bedrock",
+    "color": "#6f9f86",
+    "name": "Mixed gneiss with lenses of eclogite, amphibolite and marble (Trescolmen unit)",
+    "km2": 0.08
+   },
+   {
+    "group": "Bedrock",
+    "color": "#e8879e",
+    "name": "Granite gneiss, about 490 million years old (Simano nappe)",
+    "km2": 0.2
+   },
+   {
+    "group": "Bedrock",
+    "color": "#b98aa8",
+    "name": "Older gneiss and amphibolite (Simano nappe)",
+    "km2": 0.17
+   },
+   {
+    "group": "Bedrock",
+    "color": "#8aa9c9",
+    "name": "Calcareous schist (Tomül nappe)",
+    "km2": 0.01
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#f3e9a6",
+    "name": "Scree below rock faces",
+    "km2": 3.33
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#e6dc8a",
+    "name": "Mixed debris of streams, slopes and avalanches",
+    "km2": 1.37
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#bfe0a8",
+    "name": "Moraine left by the glaciers",
+    "km2": 1.65
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#d9b65f",
+    "name": "Rockfall blocks",
+    "km2": 0.41
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#a9c7b4",
+    "name": "Rock glacier: blocks that once crept with ice",
+    "km2": 0.19
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#cfe6f2",
+    "name": "River gravel",
+    "km2": 0.35
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#b7d6ea",
+    "name": "Stream fan",
+    "km2": 0.06
+   },
+   {
+    "group": "Loose ground on top",
+    "color": "#c9a94d",
+    "name": "Landslide mass",
+    "km2": 0.16
+   },
+   {
+    "group": "Movement",
+    "color": "hatch",
+    "name": "Whole slope that has slowly sagged",
+    "km2": 2.37
+   },
+   {
+    "group": "Lines",
+    "color": "#aa1e28",
+    "name": "Fault or boundary between tectonic units",
+    "km2": null
+   },
+   {
+    "group": "Lines",
+    "color": "#1e6e3c",
+    "name": "Crest of a moraine or rock glacier wall",
+    "km2": null
+   }
+  ]
+ },
+ "slope": {
+  "title": "Slope",
+  "source": "computed from swissALTI3D 2023, 2 m cells smoothed to about 10 m",
+  "note": "Share = part of the valley (10.2 km²). A map of slope angles is not an avalanche forecast",
+  "legend": [
+   {
+    "color": "#f7e04b",
+    "name": "30 to 35°",
+    "share": 0.175
+   },
+   {
+    "color": "#f39a2e",
+    "name": "35 to 40°",
+    "share": 0.147
+   },
+   {
+    "color": "#e0453a",
+    "name": "40 to 45°",
+    "share": 0.101
+   },
+   {
+    "color": "#8f5a9e",
+    "name": "over 45°",
+    "share": 0.224
+   }
+  ],
+  "below30": 0.353
+ }
+}
